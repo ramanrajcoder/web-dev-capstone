@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 40px;
+    background: white;
+}
+.navbar a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #333;
+}
+.logo {
+    font-weight: bold;
+    color: #2f6ce5;
+}
+
+/* HERO */
+.hero {
+    height: 80vh;
+    background: url("bg.jpeg") center/cover;
+    position: relative;
+}
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+}
+.hero-content {
+    position: relative;
+    text-align: center;
+    color: white;
+    top: 40%;
+}
+.search-box {
+    margin-top: 20px;
+}
+.search-box input,
+.search-box select,
+.search-box button {
+    padding: 10px;
+    margin: 5px;
+}
+
+/* SECTIONS */
+.section {
+    padding: 60px 40px;
+    text-align: center;
+}
+.section h2 {
+    margin-bottom: 30px;
+}
+
+/* CARDS */
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.card {
+    width: 300px;
+    background: white;
+    box-shadow: 0 0 10px #ddd;
+}
+.card img {
+    width: 100%;
+}
+.card h3 {
+    color: #2f6ce5;
+    padding: 10px;
+}
+
+/* PROPERTY DETAIL */
+.detail {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+.detail img {
+    width: 50%;
+}
+
+/* AGENTS */
+.agent img {
+    width: 100px;
+    border-radius: 50%;
+}
+
+/* STATS */
+.blue {
+    background: #2f6ce5;
+    color: white;
+}
+.stats {
+    display: flex;
+    justify-content: space-around;
+}
+
+/* NEWSLETTER */
+.newsletter {
+    background: #2f6ce5;
+    color: white;
+    padding: 40px;
+    text-align: center;
+}
+.newsletter input {
+    padding: 10px;
+    width: 250px;
+}
+.newsletter button {
+    padding: 10px 20px;
+}
+
+/* CONTACT */
+.contact-form {
+    max-width: 500px;
+    margin: auto;
+}
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+}
+
+/* FOOTER */
+.footer {
+    background: #111;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
